@@ -125,7 +125,7 @@ PocketBase est distribué sous licence [MIT](https://github.com/pocketbase/pocke
 
 ## Utilisation de l'IA
 
-OpenCode, avec le modèle GPT-6 Luna, a aidé à structurer et relire les documents, à rechercher des erreurs de Markdown et à assister les essais décrits dans ce dépôt. Les résultats annoncés ont été vérifiés avec PocketBase `0.40.6` sur Windows 11 et PowerShell `5.1`; les mots de passe de test et les données locales ne sont pas publiés. Les sources techniques sont citées ci-dessous et dans les articles concernés. Le contenu final demeure sous la responsabilité de l'auteur.
+OpenCode, avec le modèle DeepSeek V4.1 Flash, a aidé à structurer et relire les documents, à rechercher des erreurs de Markdown et à assister les essais décrits dans ce dépôt. Les résultats annoncés ont été vérifiés avec PocketBase `0.40.6` sur Windows 11 et PowerShell `5.1`; les mots de passe de test et les données locales ne sont pas publiés. Les sources techniques sont citées ci-dessous et dans les articles concernés. Le contenu final demeure sous la responsabilité de l'auteur.
 
 ## Sources
 
