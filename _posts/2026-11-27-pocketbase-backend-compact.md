@@ -34,7 +34,7 @@ flowchart LR
 
 Le schéma résume les composants observés, pas une promesse de haute disponibilité. Le fichier `pb_data` contient l'état local de l'application; le dossier `pb_migrations` peut versionner les changements de schéma. Ces deux éléments n'ont donc pas le même rôle ni la même politique Git.
 
-![La console PocketBase présente l'équipement USB de démonstration et les champs de la collection]({{ site.baseurl }}/assets/img/posts/pocketbase-console.png)
+![La console PocketBase présente l'équipement USB de démonstration et les champs de la collection](/assets/img/posts/pocketbase-console.png)
 
 ## Pour quel lecteur et quel projet?
 
