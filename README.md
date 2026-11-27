@@ -69,7 +69,7 @@ Le wiki est publié comme dépôt GitHub distinct, `5sh-tp4.wiki.git`. Il contie
 
 ## Publication du blogue
 
-Le dépôt doit rester public et GitHub Pages doit utiliser **GitHub Actions** comme source. Un `git push` sur `main` déclenche **Build and Deploy** : Ruby 3.4 installe les dépendances, Jekyll construit le site, HTML-Proofer vérifie le HTML, puis GitHub Pages publie le résultat. Le site est à l'adresse [Steve-tiogo.github.io/5sh-tp4](https://Steve-tiogo.github.io/5sh-tp4/).
+Le dépôt doit rester public et GitHub Pages doit utiliser **GitHub Actions** comme source. Vérifier ce réglage dans **Settings → Pages → Build and deployment → Source** avant le premier déploiement. Un `git push` sur `main` déclenche **Build and Deploy** : Ruby 3.4 installe les dépendances, Jekyll construit le site, HTML-Proofer vérifie le HTML, puis GitHub Pages publie le résultat. Le site est à l'adresse [Steve-tiogo.github.io/5sh-tp4](https://Steve-tiogo.github.io/5sh-tp4/).
 
 Pour un aperçu local facultatif, installer Ruby `3.4`, puis suivre les commandes de [Jekyll et du thème Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy/wiki). Les fichiers du blogue se modifient dans Git; aucun fichier n'est édité directement dans l'interface Pages.
 
