@@ -30,3 +30,14 @@ assets/js/dist
 *~
 .DS_Store
 Thumbs.db
+
+# Obsidian
+.obsidian/
+
+# PocketBase : données, exécutable et fichiers de l'archive
+pocketbase/pb_data/
+pocketbase/pocketbase.exe
+pocketbase/pocketbase
+pocketbase/*.zip
+pocketbase/LICENSE.md
+pocketbase/CHANGELOG.md

@@ -1,0 +1,7 @@
+{
+  // Reprend les règles du README.
+  "extends": "../.markdownlint.jsonc",
+
+  // Chirpy place son attribut de fichier immédiatement après les blocs de code.
+  "MD031": false
+}

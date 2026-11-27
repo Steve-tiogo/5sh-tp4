@@ -1,0 +1,20 @@
+{
+  // Toutes les règles sont actives, sauf les exceptions ci-dessous.
+  "default": true,
+
+  // Longueur des lignes : désactivée pour garder les commandes et paragraphes lisibles.
+  "MD013": false,
+
+  // HTML intégré : uniquement les éléments documentés dans les consignes.
+  "MD033": {
+    "allowed_elements": ["details", "summary", "kbd", "br"]
+  },
+
+  // Le cours est rédigé en français; on interdit les liens génériques français.
+  "MD059": {
+    "prohibited_texts": ["cliquez ici", "ici", "lien", "en savoir plus", "plus"]
+  },
+
+  // Les tableaux suivent la convention du cours sans alignement vertical des pipes.
+  "MD060": false
+}
